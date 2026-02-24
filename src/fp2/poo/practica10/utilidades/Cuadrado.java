@@ -47,7 +47,6 @@ public class Cuadrado extends MiFigura {
      */
 
 	public float getPerimetro(){
-		return 5*lado;
 	}
     /**
      * Implementación del método getColor de la interfaz Figura
